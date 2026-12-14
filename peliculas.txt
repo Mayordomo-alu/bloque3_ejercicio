@@ -5,4 +5,8 @@ Holy Grail
 =======
 Tenki no ko
 >>>>>>> 3bbbf749a986c2be8e066b948ce3257b473980df
+<<<<<<< HEAD
 Garden of words
+=======
+El sentido de la vida al fichero
+>>>>>>> 7d0f634 (Adicion de una nueva pelicula desde clon)
